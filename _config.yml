@@ -7,9 +7,9 @@ google_analytics: # Tracking ID, e.g. "UA-000000-01"
 # Author
 author:
   name: 김민우 (Minwoo Kim)
-  desc: 건양대학교 의료IT공학과 | 의료IT · AI/ML · 헬스케어 개발
+  desc: 헬스케어 앱 개발자 · 의료IT공학 전공
   email: minu2246@gmail.com
-  selfie: assets/img/profile.jpg
+  selfie: assets/img/profile.webp
 
 # social
 social:

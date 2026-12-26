@@ -5,9 +5,11 @@
   
     .selfie {
       display: block;
-      width: 120px;
+      width: 130px;
+      height: 163px;
+      object-fit: cover;
       margin: 0 auto;
-      border-radius: 100%;
+      border-radius: 14px;
     }
   
     .info {
